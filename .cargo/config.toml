@@ -1,0 +1,12 @@
+# vim:ft=toml:
+
+[target.thumbv6m-none-eabi]
+runner = 'probe-rs run --chip ATSAMD21G17D --protocol swd --speed 20000'
+
+[build]
+target = "thumbv6m-none-eabi"
+rustflags = [
+    "-C", "link-arg=--nmagic",
+#    "-C", "link-arg=-Tdefmt.x", # Only if using defmt
+    "-C", "link-arg=-Tlink.x",
+]

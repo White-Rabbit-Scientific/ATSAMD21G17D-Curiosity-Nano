@@ -1,0 +1,26 @@
+[package]
+name = "samd21"
+version = "0.1.0"
+edition = "2024"
+description = "Rust code running on Microchip Curiosity Nano Eval board"
+keywords = ["samd21", "arm", "microcontroller", "embedded"]
+categories = ["embedded", "microcontroller"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/White-Rabbit-Scientific/ATSAMD21G17D-Curiosity-Nano"
+readme = "README.md"
+
+[dependencies]
+cortex-m = { version = "0.7", features = ["critical-section-single-core"] }
+cortex-m-rt = "0.7"
+panic-halt = "1.0"
+
+atsamd-hal = { version = "0.23.4", features = ["samd21g"] }
+
+embedded-hal = "1.0"
+rtt-target = "0.6"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
