@@ -1,18 +1,21 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Rust build output
+/target/
 
-# Other files and folders
-.settings/
+# Rust generated files
+**/*.rs.bk
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Local environment / editor
+.DS_Store
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Probe-rs / debugging
+*.elf
+*.bin
+*.hex
+*.uf2
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
